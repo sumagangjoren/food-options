@@ -1,3 +1,10 @@
 <?php
 
-$conn = mysqli_connect("localhost", "root", "", "foodoptionsDB");
+$conn = new mysqli(
+    getenv('DB_HOST'),
+    getenv('DB_USER'),
+    getenv('DB_PASS'),
+    getenv('DB_NAME')
+);
+
+// $conn = mysqli_connect("localhost", "root", "", "foodoptionsDB");
